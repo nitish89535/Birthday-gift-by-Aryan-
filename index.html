@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A Little World For You - Birthday Surprise</title>
+<meta name="description" content="Happy Birthday, Beautiful. A little surprise, just for you.">
+<meta name="theme-color" content="#f6d9ee">
+<meta property="og:title" content="Happy Birthday, Beautiful ♡">
+<meta property="og:description" content="A little world, made just for you.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Dancing+Script:wght@400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<!--
+  EDIT GUIDE (sab text seedha is file me hai, koi database / localStorage nahi):
+  - Text badalna ho to neeche HTML me seedha badal dein.
+  - Photos: photos/ folder me photo1.jpg ... photo4.jpg daalein (naam wahi rakhein).
+  - Videos: videos/ folder me video1.mp4 ... video4.mp4 hain.
+-->
+</head>
+<body>
+
+<div class="petals" id="petals" aria-hidden="true"></div>
+
+<nav class="dots" id="dots" aria-label="Sections"></nav>
+
+<!-- 1. HERO -->
+<section class="screen hero" id="hero" data-title="Start">
+  <div class="glow"></div>
+  <div class="butterfly b1" aria-hidden="true"></div>
+  <div class="butterfly b2" aria-hidden="true"></div>
+  <div class="hero-inner reveal">
+    <h1 class="script big">Happy Birthday, <span>Beautiful <i class="heart-o">♡</i></span></h1>
+    <p class="sub">For my swetyyyy…</p>
+    <button class="pill" id="open">Open Your Surprise ♡</button>
+  </div>
+  <div class="rose r-left" aria-hidden="true"><svg viewBox="0 0 120 220"><path d="M60 80 C50 130 30 170 5 215" stroke="#c9a9e6" stroke-width="3" fill="none"/><circle cx="60" cy="62" r="34" fill="#f7b3cf" opacity=".55"/><circle cx="60" cy="62" r="24" fill="#ec6fa5"/><circle cx="60" cy="62" r="13" fill="#d23f85"/><circle cx="55" cy="57" r="4" fill="#fff" opacity=".8"/></svg></div>
+</section>
+
+<!-- 2. LETTER -->
+<section class="screen letter-sec" id="letter" data-title="Letter">
+  <p class="eyebrow reveal">A LETTER FROM MY HEART</p>
+  <h2 class="script title reveal">Words I've Been Wanting To Tell You <i>♡</i></h2>
+  <article class="letter reveal">
+    <div class="letter-top"></div>
+    <div class="divider"><span>♡</span></div>
+    <p class="hand">You are beautiful even in those moments when you aren't trying to be, perhaps especially then. There's a certain beauty in your simplicity too, in the way you carry yourself, the little things you do and the way you remain effortlessly you. You don't always need to dress up, put on a smile or make an effort to look beautiful, because your beauty exists even in the simplest versions of you.</p>
+    <p class="hand">And I hope you never lose the strength to stand by your beliefs, the courage to be yourself and the softness that makes you who you are. Never let the world convince you that you need to become someone else to be accepted or appreciated.</p>
+    <p class="sign script">with all my love</p>
+  </article>
+</section>
+
+<!-- 3. SCRAPBOOK -->
+<section class="screen scrap" id="scrapbook" data-title="Scrapbook">
+  <p class="eyebrow reveal">OUR LITTLE SCRAPBOOK</p>
+
+  <figure class="polaroid card reveal" style="--rot:-1deg">
+    <div class="ph"><img src="photos/photo1.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+    <figcaption class="hand">You know what's beautiful about you? Even when I try to put your beauty into words, words somehow feel insufficient. There's a certain elegance in the way you carry yourself, a kind of beauty that doesn't ask for attention but effortlessly earns it</figcaption>
+  </figure>
+
+  <figure class="polaroid card reveal" style="--rot:1.5deg">
+    <span class="tape"></span>
+    <div class="ph"><img src="photos/photo2.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+    <figcaption class="hand">Kuch toh khaas hai aapki inn aankhon mein, jo har baar dekhne par dil ko ek naya ehsaas hota hai. Kabhi inmein masoomiyat ka noor nazar aata hai, toh kabhi gehraiyon mein chhupa ek khoobsurat jahaan.<br>Your eyes aren't just beautiful to look at; they're beautiful to get lost in.</figcaption>
+  </figure>
+
+  <figure class="polaroid card reveal" style="--rot:-1.5deg">
+    <span class="tape"></span>
+    <div class="ph"><img src="photos/photo3.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+    <figcaption class="hand">Your smile has this beautiful way of making an ordinary moment feel like something worth remembering.</figcaption>
+  </figure>
+
+  <figure class="polaroid card reveal" style="--rot:2deg">
+    <span class="tape"></span>
+    <div class="ph"><img src="photos/photo4.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+    <figcaption class="hand">Khoobsurati sirf chehre mein nahi hoti, aur tumhe dekhkar toh lagta hai ki jaise bhagwan ne apni saari nazakat tum mein hi utaar di ho.</figcaption>
+  </figure>
+
+  <div class="card textcard reveal">
+    <p class="hand">Some people brighten the world, and somehow your smile manages to brighten mine without even trying.<br>The sun has its golden hour, but you have a way of looking beautiful at every hour.</p>
+  </div>
+
+  <div class="card textcard reveal">
+    <p class="hand">I admire the woman you've grown into, but I also want to cherish the little girl within you who throws tantrums and finds happiness in the simplest moments.<br>And honestly, I don't see you as a grown girl for me, you always will be a innocent cute baby girl</p>
+  </div>
+</section>
+
+<!-- 4. MOVING PICTURES -->
+<section class="screen moving" id="videos" data-title="Videos">
+  <p class="eyebrow reveal">MOVING PICTURES</p>
+
+  <figure class="vcard reveal">
+    <div class="frame"><video controls playsinline preload="metadata" poster="videos/poster1.jpg"><source src="videos/video1.mp4" type="video/mp4"></video></div>
+    <figcaption class="hand">Happy birthday to the strongest, most beautiful girl, my sweetest Sweety, and the little girl whom I'll always adore and love the most</figcaption>
+  </figure>
+
+  <figure class="vcard reveal">
+    <div class="frame"><video controls playsinline preload="metadata" poster="videos/poster2.jpg"><source src="videos/video2.mp4" type="video/mp4"></video></div>
+    <figcaption class="hand">Tumhari aankhon ki shararat aur unki gehraai ka kya kehna, kabhi ek nazar mein sukoon de jaati hain toh kabhi ek hi nazar mein dil chura leti hain.</figcaption>
+  </figure>
+
+  <figure class="vcard reveal">
+    <div class="frame"><video controls playsinline preload="metadata" poster="videos/poster3.jpg"><source src="videos/video3.mp4" type="video/mp4"></video></div>
+    <figcaption class="hand">Tumhara milna kismat ke kisi khoobsurat tohfe jaisa lagta hai. Tumhe dekhkar dil ko ek aisa ehsaas hota hai, jaise mohabbat se pehli baar mulaqat hui ho aur main taumra aapka aabhari rahunga malkin</figcaption>
+  </figure>
+
+  <figure class="vcard reveal">
+    <div class="frame"><video controls playsinline preload="metadata" poster="videos/poster4.jpg"><source src="videos/video4.mp4" type="video/mp4"></video></div>
+    <figcaption class="hand">Ek aur yaad, sirf tumhare liye ♡</figcaption>
+  </figure>
+</section>
+
+<!-- 5. WISHES -->
+<section class="screen wishes" id="wishes" data-title="Wishes">
+  <p class="eyebrow reveal">FOUR LITTLE WISHES</p>
+  <div class="wish reveal"><b class="num script">1</b><h3 class="hand">A wish for your days</h3><p>May every morning feel like a soft pink sunrise and every evening end with a little magic.</p></div>
+  <div class="wish reveal"><b class="num script">2</b><h3 class="hand">For your bright heart</h3><p>You make every room feel warmer, and I hope the world notices the light you bring.</p></div>
+  <div class="wish reveal"><b class="num script">3</b><h3 class="hand">For the dreams you hold</h3><p>May the things you have been quietly hoping for find their way to you this year.</p></div>
+  <div class="wish reveal"><b class="num script">4</b><h3 class="hand">For always</h3><p>Whatever this next year brings, I hope you know how deeply you are loved.</p></div>
+
+  <div class="wish more reveal">
+    <h3 class="hand pinkline">and one more thing</h3>
+    <p>"I admire the woman you've grown into, but I also want to hold on to the little girl in you who makes everything so special. You deserve to be loved, appreciated and cherished in every way, not just by the ones you find easiest to love."</p>
+  </div>
+</section>
+
+<!-- 6. LAST PAGE -->
+<section class="screen last" id="last" data-title="The end">
+  <div class="butterfly b3" aria-hidden="true"></div>
+  <div class="arch reveal">
+    <p class="eyebrow">THE LAST PAGE</p>
+    <h2 class="script title">Until The Next Beautiful Chapter <i>♡</i></h2>
+    <p class="hand">There's something incredibly special about you, something that makes even the simplest moments feel a little more beautiful.</p>
+    <p class="hand">I hope life treats you as gently as your smile makes the world feel, and may you never have to dim your light for anything or anyone.</p>
+    <p class="hand">Keep smiling, keep shining and never forget how special you are.</p>
+    <p class="sign script big2">Forever yours</p>
+  </div>
+  <p class="keep reveal">Keep Smiling, Beautiful. ♡</p>
+  <div class="rose r-left" aria-hidden="true"><svg viewBox="0 0 120 220"><path d="M60 80 C50 130 30 170 5 215" stroke="#c9a9e6" stroke-width="3" fill="none"/><circle cx="60" cy="62" r="34" fill="#f7b3cf" opacity=".55"/><circle cx="60" cy="62" r="24" fill="#ec6fa5"/><circle cx="60" cy="62" r="13" fill="#d23f85"/><circle cx="55" cy="57" r="4" fill="#fff" opacity=".8"/></svg></div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
